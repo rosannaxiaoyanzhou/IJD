@@ -354,10 +354,8 @@ a.credit {
 .photo-1 { width: 158px; height: calc(211px + var(--extra)); }
 .photo-2 { width: 156px; height: calc(208px + var(--extra)); }
 .photo-3 { width: 191px; height: calc(255px + var(--extra)); }
-.photo-8 { width: 242px; height: calc(182px + var(--extra)); }
 .photo-6 { width: 172px; height: calc(229px + var(--extra)); }
 .photo-5 { width: 278px; height: calc(209px + var(--extra)); }
-.photo-9 { width: 195px; height: calc(260px + var(--extra)); }
 .photo-10 { width: 180px; height: calc(240px + var(--extra)); }
 .photo-11 { width: 158px; height: calc(211px + var(--extra)); }
 .photo-12 { width: 242px; height: calc(182px + var(--extra)); }
@@ -366,18 +364,13 @@ a.credit {
 .photo-15 { width: 180px; height: calc(240px + var(--extra)); }
 .photo-16 { width: 191px; height: calc(255px + var(--extra)); }
 .photo-17 { width: 278px; height: calc(208px + var(--extra)); }
-.photo-18 { width: 195px; height: calc(260px + var(--extra)); }
 .photo-19 { width: 250px; height: calc(188px + var(--extra)); }
 .photo-20 { width: 166px; height: calc(221px + var(--extra)); }
 .photo-21 { width: 158px; height: calc(211px + var(--extra)); }
-.photo-22 { width: 172px; height: calc(229px + var(--extra)); }
 .photo-23 { width: 180px; height: calc(240px + var(--extra)); }
 .photo-24 { width: 191px; height: calc(255px + var(--extra)); }
 .photo-25 { width: 242px; height: calc(182px + var(--extra)); }
 .photo-26 { width: 260px; height: calc(195px + var(--extra)); }
-.photo-27 { width: 195px; height: calc(260px + var(--extra)); }
-.photo-28 { width: 166px; height: calc(221px + var(--extra)); }
-.photo-29 { width: 278px; height: calc(208px + var(--extra)); }
 .photo-30 { width: 158px; height: calc(211px + var(--extra)); }
 .photo-31 { width: 250px; height: calc(188px + var(--extra)); }
 .photo-32 { width: 242px; height: calc(182px + var(--extra)); }
@@ -392,15 +385,7 @@ a.credit {
 .photo-41 { width: 260px; height: calc(195px + var(--extra)); }
 .photo-42 { width: 166px; height: calc(221px + var(--extra)); }
 .photo-43 { width: 278px; height: calc(208px + var(--extra)); }
-.photo-44 { width: 158px; height: calc(211px + var(--extra)); }
-.photo-45 { width: 172px; height: calc(229px + var(--extra)); }
 .photo-46 { width: 250px; height: calc(188px + var(--extra)); }
-.photo-47 { width: 242px; height: calc(182px + var(--extra)); }
-.photo-48 { width: 180px; height: calc(240px + var(--extra)); }
-.photo-49 { width: 191px; height: calc(255px + var(--extra)); }
-.photo-50 { width: 195px; height: calc(260px + var(--extra)); }
-.photo-51 { width: 260px; height: calc(195px + var(--extra)); }
-.photo-52 { width: 166px; height: calc(221px + var(--extra)); }
 .photo-53 { width: 278px; height: calc(208px + var(--extra)); }
 .photo-54 { width: 250px; height: calc(188px + var(--extra)); }
 .photo-55 { width: 242px; height: calc(182px + var(--extra)); }
@@ -509,10 +494,8 @@ body.home {
   .photo-1 { width: 137px;     height: calc(182px + var(--extra)); --pad: 8px; }
   .photo-2 { width: 128.822px; height: calc(171.763px + var(--extra)); --pad: 8px; }
   .photo-3 { width: 134.83px;  height: calc(179.773px + var(--extra)); --pad: 10.582px; }
-  .photo-8 { width: 173px;     height: calc(130px + var(--extra)); --pad: 8px; }
   .photo-6 { width: 131.818px; height: calc(175.758px + var(--extra)); --pad: 8px; }
   .photo-5 { width: 193px;     height: calc(145px + var(--extra)); --pad: 8px; }
-  .photo-9 { width: 107px;     height: calc(143px + var(--extra)); --pad: 9.919px; }
   .photo-10 { width: 132px;     height: calc(176px + var(--extra)); --pad: 8px; }
   .photo-11 { width: 132px;     height: calc(176px + var(--extra)); --pad: 8px; }
   .photo-12 { width: 173px;     height: calc(130px + var(--extra)); --pad: 8px; }
@@ -521,18 +504,13 @@ body.home {
   .photo-15 { width: 128px;     height: calc(171px + var(--extra)); --pad: 8px; }
   .photo-16 { width: 134px;     height: calc(179px + var(--extra)); --pad: 8px; }
   .photo-17 { width: 180px;     height: calc(135px + var(--extra)); --pad: 8px; }
-  .photo-18 { width: 124px;     height: calc(165px + var(--extra)); --pad: 8px; }
   .photo-19 { width: 173px;     height: calc(130px + var(--extra)); --pad: 8px; }
   .photo-20 { width: 132px;     height: calc(176px + var(--extra)); --pad: 8px; }
   .photo-21 { width: 137px;     height: calc(183px + var(--extra)); --pad: 8px; }
-  .photo-22 { width: 128px;     height: calc(171px + var(--extra)); --pad: 8px; }
   .photo-23 { width: 134px;     height: calc(179px + var(--extra)); --pad: 8px; }
   .photo-24 { width: 124px;     height: calc(165px + var(--extra)); --pad: 8px; }
   .photo-25 { width: 193px;     height: calc(145px + var(--extra)); --pad: 8px; }
   .photo-26 { width: 180px;     height: calc(135px + var(--extra)); --pad: 8px; }
-  .photo-27 { width: 132px;     height: calc(176px + var(--extra)); --pad: 8px; }
-  .photo-28 { width: 137px;     height: calc(183px + var(--extra)); --pad: 8px; }
-  .photo-29 { width: 173px;     height: calc(130px + var(--extra)); --pad: 8px; }
   .photo-30 { width: 128px;     height: calc(171px + var(--extra)); --pad: 8px; }
   .photo-31 { width: 193px;     height: calc(145px + var(--extra)); --pad: 8px; }
   .photo-32 { width: 180px;     height: calc(135px + var(--extra)); --pad: 8px; }
@@ -547,15 +525,7 @@ body.home {
   .photo-41 { width: 193px;     height: calc(145px + var(--extra)); --pad: 8px; }
   .photo-42 { width: 128px;     height: calc(171px + var(--extra)); --pad: 8px; }
   .photo-43 { width: 180px;     height: calc(135px + var(--extra)); --pad: 8px; }
-  .photo-44 { width: 134px;     height: calc(179px + var(--extra)); --pad: 8px; }
-  .photo-45 { width: 124px;     height: calc(165px + var(--extra)); --pad: 8px; }
   .photo-46 { width: 173px;     height: calc(130px + var(--extra)); --pad: 8px; }
-  .photo-47 { width: 193px;     height: calc(145px + var(--extra)); --pad: 8px; }
-  .photo-48 { width: 132px;     height: calc(176px + var(--extra)); --pad: 8px; }
-  .photo-49 { width: 137px;     height: calc(183px + var(--extra)); --pad: 8px; }
-  .photo-50 { width: 128px;     height: calc(171px + var(--extra)); --pad: 8px; }
-  .photo-51 { width: 180px;     height: calc(135px + var(--extra)); --pad: 8px; }
-  .photo-52 { width: 134px;     height: calc(179px + var(--extra)); --pad: 8px; }
   .photo-53 { width: 173px;     height: calc(130px + var(--extra)); --pad: 8px; }
   .photo-54 { width: 193px;     height: calc(145px + var(--extra)); --pad: 8px; }
   .photo-55 { width: 180px;     height: calc(135px + var(--extra)); --pad: 8px; }
@@ -726,14 +696,15 @@ body.home {
 
 /* ---------- film page ---------- */
 
-/* the film page is taller than the others: 1280x1303 in Figma */
+/* the film page is taller than the others: 1280x1303 in Figma, plus a
+   fourth row for film-9 and film-10 */
 .canvas.film-canvas {
-  height: 1303px;
+  height: 1756px;
 }
 
 @media (min-width: 701px) and (max-width: 1280px) {
   .film-wrap {
-    height: calc(1303px * (100vw / 1280px));
+    height: calc(1756px * (100vw / 1280px));
   }
 }
 
@@ -788,6 +759,8 @@ body.home {
 .film-6 { left: 848px; top: 407px; }
 .film-7 { left: 292px; top: 680px; }
 .film-8 { left: 692px; top: 680px; }
+.film-9 { left: 292px; top: 1251px; }
+.film-10 { left: 692px; top: 1251px; }
 
 .film-1 .film-shot { width: 267px;     height: 150px;     box-shadow: 0 0 11.25px rgba(0, 0, 0, 0.15); }
 .film-2 .film-shot { width: 266.087px; height: 149.739px; box-shadow: 0 0 9.783px rgba(0, 0, 0, 0.15); }
@@ -797,6 +770,8 @@ body.home {
 .film-6 .film-shot { width: 266px;     height: 149.69px; }
 .film-7 .film-shot,
 .film-8 .film-shot { width: 266px;     height: 472.684px; }
+.film-9 .film-shot { width: 266px;     height: 354.667px; }
+.film-10 .film-shot { width: 266px;    height: 199.5px; }
 
 /* no mobile frame in Figma yet: stack the cards in the 402px column */
 @media (max-width: 700px) {
